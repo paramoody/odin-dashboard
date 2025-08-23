@@ -1,0 +1,36 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.container div{
+    border: 1px solid black;
+    
+}
+.dashboard{
+    grid-column: 1;
+    grid-row: 1/6;
+}
+.header{
+    grid-column: 2/5;
+}
+.projects{
+    grid-column: 2/4;
+    grid-row: 2/6;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.announcements{
+    grid-row: 2/4;
+}
+.trending{
+    grid-row: 4/6;
+}
